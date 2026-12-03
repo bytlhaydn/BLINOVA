@@ -1,0 +1,50 @@
+{
+  "name": "blinova",
+  "version": "1.0.0",
+  "description": "BLINOVA Intelligent Safety System - IoT Control Center",
+  "main": "main.js",
+  "productName": "BLINOVA",
+  "author": "Beytullah Aydin",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64",
+    "build:installer": "electron-builder --config installer.json --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.blinova.controlcenter",
+    "productName": "BLINOVA",
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "services.js",
+      "preload.js",
+      "splash-preload.js",
+      "splash.js",
+      "splash.html",
+      "assets/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "BLINOVA.exe"
+    }
+  }
+}

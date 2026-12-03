@@ -1,0 +1,60 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets.h
+passwd
+device-setup.txt
+*.key
+*.pem
+*.crt
+*.csr
+*.pfx
+*.p12
+certs/
+
+# Database and local data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+runtime/
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Electron and installer
+dist/
+dist-installer/
+installer-payload/
+*.exe
+
+# Old versions and backups
+archive/
+backup/
+backups/
+*.zip
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Legacy development tools
+/desktop/
+/tests/

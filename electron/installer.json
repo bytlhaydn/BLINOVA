@@ -1,0 +1,38 @@
+{
+  "appId": "com.blinova.controlcenter",
+  "productName": "BLINOVA",
+  "asar": true,
+  "directories": {
+    "output": "dist-installer"
+  },
+  "files": [
+    "main.js",
+    "services.js",
+    "preload.js",
+    "splash-preload.js",
+    "splash.js",
+    "splash.html",
+    "assets/**/*",
+    "package.json"
+  ],
+  "win": {
+    "icon": "assets/icon.ico",
+    "target": [
+      "nsis"
+    ],
+    "artifactName": "BLINOVA-Setup.exe"
+  },
+  "extraResources": [
+    {
+      "from": "installer-payload",
+      "to": "payload"
+    }
+  ],
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "deleteAppDataOnUninstall": false
+  }
+}
